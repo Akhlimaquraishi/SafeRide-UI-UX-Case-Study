@@ -78,3 +78,9 @@ All original project materials and contributions belong to their respective crea
 
 - Figma Prototype: https://www.figma.com/proto/0mcO0ZvJOo1J26lW73wV/Untitled?node-id=1-2&p=f&t=9ZR48xGLDWNzNLdb-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1
 - Figma Audit: https://www.figma.com/design/jgOAqfhj4rDL59ru7SB7ZV/FlyconAI-UX-UI-Audit?node-id=0-1&p=f&t=NrtSmU3FXHwYdcdz-0
+
+## License & Usage Status
+
+No LICENSE file is included in this repository, and a LICENSE file was not found at the checked path in the referenced original repository.
+
+This attribution does not grant permission to copy, modify, or redistribute the original team's work. Until the original creators' license or written permission is confirmed, treat this repository as a private learning reference and do not redistribute its original screens, assets, research, or documentation. Any independently created work should be clearly separated and credited as your own.
