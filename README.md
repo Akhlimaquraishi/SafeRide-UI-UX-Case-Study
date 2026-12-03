@@ -1,86 +1,91 @@
-# SafeRide – UI/UX Case Study (Learning Project)
+# SafeRide – Women's Safety Ride-Sharing App | UI/UX Case Study
 
-A reference-based UI/UX case study exploring a safety-first ride-sharing mobile app concept designed to improve women's safety and confidence during trips.
+**Ride with confidence. Get home safe.**
 
-**SafeRide – Ride with confidence. Get home safe.**
+## About the Project
 
-## About
+SafeRide is a safety-focused ride-sharing mobile app concept designed to make travel safer and more comfortable for women.
 
-SafeRide is a safety-first ride-sharing mobile app concept. This repository is maintained as a learning and reference project based on an existing four-week UI/UX design internship case study.
+The project explores how thoughtful UI/UX design can improve user confidence through safety features, simple navigation, and an easy-to-use interface.
 
-It helps me understand the complete product design process, from user research and wireframing to visual design, accessibility, and developer handoff.
+## Project Goals
 
-## Original Project – 4 Week Breakdown
+- Create a user-friendly ride-sharing experience.
+- Make emergency assistance easily accessible.
+- Improve trust and confidence during rides.
+- Organize important safety features in one place.
+- Explore a complete mobile app design process.
 
-### Week 1: Research & Strategy
-- User interviews and surveys to understand safety concerns.
-- Competitive analysis of Uber, Careem, and safety apps.
-- User personas, user journeys, and problem statements.
-- Information architecture and primary user flows.
+## Key Features
 
-### Week 2: Wireframing & User Flows
-- Low-fidelity wireframes for key screens.
-- User flows with a focus on the Emergency SOS journey.
-- Usability testing and design iterations.
-- App structure and navigation.
+- **One-Tap SOS:** Quick access to emergency assistance.
+- **Trusted Contacts:** Share ride information with trusted people.
+- **Driver Verification:** Help users feel more confident about their rides.
+- **Safe Routes:** Explore safety-focused route information.
+- **In-App Safety Toolkit:** Keep essential safety options accessible.
 
-### Week 3: Visual Design & Prototyping
-- Design system: colors, typography, icons, and components.
-- High-fidelity screens for onboarding, booking, ride tracking, and profile.
-- Interactive Figma prototype.
-- Internal design review and refinements.
+## UI/UX Design Process Explored
 
-### Week 4: Accessibility & Developer Handoff
-- UI consistency and accessibility review.
-- Color contrast and touch-target considerations.
-- Figma Dev Mode and design documentation.
-- Branding assets and final presentation.
+### 1. Research & Strategy
+- Understanding women's travel safety concerns.
+- Exploring existing ride-sharing and safety apps.
+- Studying user personas and journey maps.
+- Identifying important user needs and problems.
 
-## Key Features Explored
-- One-Tap SOS
-- Trusted Contacts
-- Driver Verification
-- Safe Routes
-- In-App Safety Toolkit
+### 2. Wireframing & User Flows
+- Planning the app structure and navigation.
+- Exploring low-fidelity screen layouts.
+- Mapping the booking and emergency SOS journeys.
+- Understanding usability testing and design iterations.
 
-## Tools Used in the Original Project
-- Design: Figma
-- Research: Google Forms, Miro
-- Prototyping: Figma Interactive Components
-- Handoff: Figma Dev Mode
-- Documentation: Google Docs
+### 3. Visual Design & Prototyping
+- Exploring typography, colors, icons, and components.
+- Studying onboarding, booking, ride tracking, and profile screens.
+- Exploring interactive Figma prototypes.
+- Reviewing interface consistency.
 
-## Original Team
+### 4. Accessibility & Handoff
+- Understanding color contrast and touch targets.
+- Exploring accessibility considerations.
+- Learning about Figma Dev Mode.
+- Reviewing design documentation and handoff practices.
 
-- Saad – Team Lead, UI Audit, Demo Presenter
-- Safa – Branding, Visual Design
-- Arnib – Developer Handoff, Demo Slides
-- Iqra – Accessibility, Walkthrough Video
+## Tools & Platforms
 
-## My Learning & Exploration
+- Figma – UI design and prototyping
+- Google Forms – Research exploration
+- Miro – User-flow and planning exploration
+- Google Docs – Documentation
 
-Through this reference project, I explored:
-- The stages of a complete UI/UX design process.
-- User research and persona creation.
-- Wireframing and user-flow planning.
-- Visual design and interactive prototyping.
+## My Learning & Contributions
+
+Through this project, I explored:
+
+- Mobile app UI/UX design principles.
+- User research and problem identification.
+- User personas and journey mapping concepts.
+- Wireframes and user-flow planning.
+- Visual design and Figma prototyping.
 - Accessibility and developer handoff concepts.
 
-This repository is a learning and reference project. The original project materials and team contributions are not my independent work.
+I used this project as a practical learning reference to understand how a safety-focused mobile application can be planned and designed.
 
 ## Credits & Attribution
 
-Original Repository: https://github.com/saadmiraj/SafeRide-UX-UI-Internship
+This is a reference-based learning project.
 
-All original project materials and contributions belong to their respective creators.
+Original project: [SafeRide – UI/UX Internship Case Study](https://github.com/saadmiraj/SafeRide-UX-UI-Internship)
 
-## Original Project References
+Original team contributions and materials belong to their respective creators. This repository does not claim the original team's work as independently created work.
 
-- Figma Prototype: https://www.figma.com/proto/0mcO0ZvJOo1J26lW73wV/Untitled?node-id=1-2&p=f&t=9ZR48xGLDWNzNLdb-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1
-- Figma Audit: https://www.figma.com/design/jgOAqfhj4rDL59ru7SB7ZV/FlyconAI-UX-UI-Audit?node-id=0-1&p=f&t=NrtSmU3FXHwYdcdz-0
+## License & Usage
 
-## License & Usage Status
+No verified license or written permission for redistribution of the original project materials has been confirmed. Original screens, assets, research, and documentation should not be redistributed without appropriate permission.
 
-No LICENSE file is included in this repository, and a LICENSE file was not found at the checked path in the referenced original repository.
+---
 
-This attribution does not grant permission to copy, modify, or redistribute the original team's work. Until the original creators' license or written permission is confirmed, treat this repository as a private learning reference and do not redistribute its original screens, assets, research, or documentation. Any independently created work should be clearly separated and credited as your own.
+**Project Category:** UI/UX Design | Mobile App | Women's Safety | Ride-Sharing
+
+**Tool:** Figma
+
+**Purpose:** Learning, design exploration, and portfolio development
