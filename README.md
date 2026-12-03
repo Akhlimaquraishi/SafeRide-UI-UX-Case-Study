@@ -50,6 +50,13 @@ Saad - Team Lead, UI Audit, Demo Presenter
 Safa - Branding, Visual Design  
 
 Arnib - Developer Handoff, Demo Slides  
+## Credits & Attribution
+
+This project is based on the original SafeRide UI/UX Internship case study.
+
+Original Repository: https://github.com/saadmiraj/SafeRide-UX-UI-Internship
+
+All original team contributions and project materials are credited to their respective creators.
 
 Iqra - Accessibility, Walkthrough Video
 # View the Project
