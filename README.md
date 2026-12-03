@@ -1,65 +1,80 @@
-# SafeRide-UX-UI-Internship
-A safety-first ride-sharing mobile app designed to empower women with real-time safety features. UI/UX case study covering research, wireframes high-fidelity design, accessibilty and developer handoff. 
-SafeRide 
-Ride with confidence. Get home safe.
-# About
-SafeRide is a safety-first ride-sharing mobile app concept designed to give women more control, visibility, and peace of mind during every trip. This repository documents the complete 4-week UI/UX design sprint from research to developer handoff.
-# What We Did - 4 Week Breakdown
-Week 1: Research & Strategy
-We started by understanding the problem.  
-Conducted user interviews and surveys to identify safety pain points for women in ride-sharing.  
-Competitive analysis of Uber, Careem, and safety apps  Created user personas, user journeys, and defined the core problem statement.  
-Mapped the Information Architecture and primary user flows: Onboarding → Booking → Ride → SOS
+# SafeRide – UI/UX Case Study (Learning Project)
 
-Week 2: Wireframing & Flow
-Focused on structure before visuals.  
-Sketched low-fidelity wireframes for all key screens.
-Designed the full user flow with special focus on the Emergency SOS journey.  
-Conducted usability testing on wireframes and iterated based on feedback.  
-Finalized the app structure and navigation.
+A reference-based UI/UX case study exploring a safety-first ride-sharing mobile app concept designed to improve women's safety and confidence during trips.
 
-Week 3: Visual Design & Prototyping
-Brought the app to life.  
-Built a design system: color palette, typography, iconography, and reusable components.  
-Designed high-fidelity screens for onboarding, home/map, booking, ride tracking, profile, and emergency.  
-Created an interactive Figma prototype of the full safety journey.  Internal team review and design refinements.
+**SafeRide – Ride with confidence. Get home safe.**
 
-Week 4: Polish, Accessibility & Handoff
-Made it dev-ready and presentation-ready.  
-Full UI audit for consistency in spacing, colors, and components.  
-Accessibility pass for color contrast and 44px tap targets as per WCAG.  
-Developer handoff: Figma Dev Mode, design tokens, component specs, and handoff documentation.  
-Branding assets: App icon, 1-pager intro, and mini brand guidelines.  
-2-3 min walkthrough video of the prototype.  
-Final demo presentaion.
-# Key Features
-One-Tap SOS - Instantly alerts emergency contacts with live location + audio.  
-Trusted Contacts - Auto share trip details and live tracking.  
-Driver Verification - Safety score, ratings, and ID check.
-Safe Routes - Avoid isolated/low-light areas, especially at night.  
-In-App Safety Toolkit - Fake call, share ride, and quick exit.
-# Tools Used
-Design: Figma
-Research: Google Forms, Miro
-Prototyping: Figma Interactive Components
-Handoff: Figma Dev Mode
-Documentation: Google Docs
-# Team
-Saad - Team Lead, UI Audit, Demo Presenter
+## About
 
-Safa - Branding, Visual Design  
+SafeRide is a safety-first ride-sharing mobile app concept. This repository is maintained as a learning and reference project based on an existing four-week UI/UX design internship case study.
 
-Arnib - Developer Handoff, Demo Slides  
+It helps me understand the complete product design process, from user research and wireframing to visual design, accessibility, and developer handoff.
+
+## Original Project – 4 Week Breakdown
+
+### Week 1: Research & Strategy
+- User interviews and surveys to understand safety concerns.
+- Competitive analysis of Uber, Careem, and safety apps.
+- User personas, user journeys, and problem statements.
+- Information architecture and primary user flows.
+
+### Week 2: Wireframing & User Flows
+- Low-fidelity wireframes for key screens.
+- User flows with a focus on the Emergency SOS journey.
+- Usability testing and design iterations.
+- App structure and navigation.
+
+### Week 3: Visual Design & Prototyping
+- Design system: colors, typography, icons, and components.
+- High-fidelity screens for onboarding, booking, ride tracking, and profile.
+- Interactive Figma prototype.
+- Internal design review and refinements.
+
+### Week 4: Accessibility & Developer Handoff
+- UI consistency and accessibility review.
+- Color contrast and touch-target considerations.
+- Figma Dev Mode and design documentation.
+- Branding assets and final presentation.
+
+## Key Features Explored
+- One-Tap SOS
+- Trusted Contacts
+- Driver Verification
+- Safe Routes
+- In-App Safety Toolkit
+
+## Tools Used in the Original Project
+- Design: Figma
+- Research: Google Forms, Miro
+- Prototyping: Figma Interactive Components
+- Handoff: Figma Dev Mode
+- Documentation: Google Docs
+
+## Original Team
+
+- Saad – Team Lead, UI Audit, Demo Presenter
+- Safa – Branding, Visual Design
+- Arnib – Developer Handoff, Demo Slides
+- Iqra – Accessibility, Walkthrough Video
+
+## My Learning & Exploration
+
+Through this reference project, I explored:
+- The stages of a complete UI/UX design process.
+- User research and persona creation.
+- Wireframing and user-flow planning.
+- Visual design and interactive prototyping.
+- Accessibility and developer handoff concepts.
+
+This repository is a learning and reference project. The original project materials and team contributions are not my independent work.
+
 ## Credits & Attribution
-
-This project is based on the original SafeRide UI/UX Internship case study.
 
 Original Repository: https://github.com/saadmiraj/SafeRide-UX-UI-Internship
 
-All original team contributions and project materials are credited to their respective creators.
+All original project materials and contributions belong to their respective creators.
 
-Iqra - Accessibility, Walkthrough Video
-# View the Project
-Figma Prototype: https://www.figma.com/proto/0mcO0ZvJOo1J26lW73wVdV/Untitled?node-id=1-2&p=f&t=9ZR48xGLDWNzNLdb-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1
+## Original Project References
 
-Figma Audit: https://www.figma.com/design/jgOAqfhj4rDL59ru7SB7ZV/FlyconAI-UX-UI-Audit?node-id=0-1&p=f&t=NrtSmU3FXHwYdcdz-0
+- Figma Prototype: https://www.figma.com/proto/0mcO0ZvJOo1J26lW73wV/Untitled?node-id=1-2&p=f&t=9ZR48xGLDWNzNLdb-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1
+- Figma Audit: https://www.figma.com/design/jgOAqfhj4rDL59ru7SB7ZV/FlyconAI-UX-UI-Audit?node-id=0-1&p=f&t=NrtSmU3FXHwYdcdz-0
