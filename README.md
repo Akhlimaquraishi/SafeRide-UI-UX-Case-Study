@@ -70,13 +70,11 @@ Through this project, I explored:
 
 I used this project as a practical learning reference to understand how a safety-focused mobile application can be planned and designed.
 
-## Credits & Attribution
+## My Design & Learning
 
-This is a reference-based learning project.
+This project helped me explore the UI/UX design process for a women's safety ride-sharing application. I focused on understanding user-friendly layouts, safety-focused features, navigation, and interactive prototyping using Figma.
 
-Original project: [SafeRide – UI/UX Internship Case Study](https://github.com/saadmiraj/SafeRide-UX-UI-Internship)
-
-Original team contributions and materials belong to their respective creators. This repository does not claim the original team's work as independently created work.
+The project is part of my UI/UX learning journey, where I continue improving my design skills and practical understanding.
 
 ## License & Usage
 
